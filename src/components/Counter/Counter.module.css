@@ -1,0 +1,46 @@
+.counter, .reset{
+    width: 300px;
+    height: 70px;
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.06) 0px 2px 4px -1px;
+    border: 3px solid rgb(232, 134, 85);
+
+}
+
+.inc{
+    border-left: 2px solid rgba(136, 136, 136, 0.489);
+}
+.dec{
+    border-right: 2px solid rgba(136, 136, 136, 0.489);
+}
+
+button{
+    width: 100%;
+    font-size: 30px;
+    background-color: transparent;
+    border: none;
+    color: #bb734c;
+}
+
+button:hover{
+    background-color: antiquewhite;
+}
+
+h1{
+    width: 100%;
+    text-align: center;
+    align-content: center;
+    font-weight: 500;
+}
+
+.reset{
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    font-size: 25px;
+}
+
